@@ -1,0 +1,923 @@
+
+
+Experiment 1: Basic Git Operations
+
+A. Basic viva questions
+1. What is Git?
+
+Git is a distributed version control system used to track changes in source code and manage projects collaboratively.
+
+2. What is version control?
+
+Version control is a system that records changes made to files over time, allowing us to track, compare and restore previous versions.
+
+3. Why do we use Git?
+
+To track changes in code.
+
+To maintain different versions.
+
+To collaborate with other developers.
+
+To recover previous versions.
+
+To manage branches.
+
+4. What is a repository?
+
+A repository is a storage location that contains project files and their version history.
+
+5. What are the two types of repositories?
+
+Local repository: Stored on our computer.
+
+Remote repository: Stored on a server or platform like GitHub.
+
+6. What is GitHub?
+
+GitHub is a cloud-based platform used to host Git repositories and collaborate with other developers.
+
+7. What is the difference between Git and GitHub?
+
+Git is a version control tool, whereas GitHub is an online platform that hosts Git repositories.
+
+8. What is a distributed version control system?
+
+It is a system in which every developer has a complete copy of the repository and its version history.
+
+9. What is Git Bash?
+
+Git Bash is a command-line application that provides a Unix-like environment for executing Git commands on Windows.
+
+10. What is a commit?
+
+A commit is a snapshot of the changes made to files in a repository at a particular point in time.
+
+B. Git commands – Very important
+11. What is the purpose of git init?
+
+It initializes a new Git repository in the current directory.
+
+12. What does git config do?
+
+It configures Git settings such as the username and email address.
+
+13. Why do we use --global?
+
+It applies the configuration to all Git repositories belonging to the current user.
+
+14. What is the purpose of git config --list?
+
+It displays the current Git configuration settings.
+
+15. What does mkdir do?
+
+It creates a new directory or folder.
+
+16. What does cd do?
+
+It changes the current working directory.
+
+17. What is the purpose of git add?
+
+It stages changes so that they can be included in the next commit.
+
+18. What does git commit -m do?
+
+It saves staged changes into the repository with a descriptive message.
+
+19. Why do we use commit messages?
+
+To describe the changes made in a particular commit.
+
+20. What is the purpose of git remote add origin?
+
+It connects the local repository to a remote repository and gives the remote the name origin.
+
+21. What does origin mean?
+
+origin is the conventional default name given to the remote repository.
+
+22. What is the purpose of git push?
+
+It uploads local commits to a remote repository.
+
+23. What does git push -u origin master do?
+
+It pushes the local master branch to the remote repository and sets the upstream tracking relationship.
+
+24. What is the difference between fetch and pull?
+
+git fetch: Downloads changes from the remote repository without merging them into the current branch.
+
+git pull: Fetches changes and integrates them into the current branch.
+
+25. What does git fetch origin do?
+
+It downloads updates from the remote repository named origin.
+
+26. What does git log display?
+
+It displays the commit history of the repository.
+
+27. What does git log origin/master display?
+
+It displays the commit history of the remote-tracking branch origin/master.
+
+28. What does git pull origin master do?
+
+It fetches and merges changes from the remote master branch into the local branch.
+
+29. What does cat hello.txt do?
+
+It displays the contents of the file hello.txt in the terminal.
+
+30. What does echo do?
+
+It displays text or writes text into a file when used with redirection.
+
+C. Branching and merging
+31. What is a branch in Git?
+
+A branch is an independent line of development that allows developers to work on features without directly modifying the main branch.
+
+32. Why is branching important?
+
+It allows multiple developers to work on different features independently.
+
+33. What does git checkout -b feature-update do?
+
+It creates a new branch named feature-update and switches to it.
+
+34. What does git checkout master do?
+
+It switches the working directory to the master branch.
+
+35. What is merging?
+
+Merging combines the changes from one branch into another branch.
+
+36. What does git merge feature-update do?
+
+It merges the changes from the feature-update branch into the currently active branch.
+
+37. What is the difference between a branch and a repository?
+
+A repository contains the complete project and its history, while a branch represents a separate line of development within that repository.
+
+38. What is a merge conflict?
+
+A merge conflict occurs when Git cannot automatically combine changes made to the same part of a file.
+
+39. Can we create multiple branches?
+
+Yes. We can create multiple branches for different features or development tasks.
+
+40. What happens after merging a branch?
+
+The changes from the source branch become part of the branch into which it was merged. The original branch is not automatically deleted.
+
+D. Tricky practical questions
+41. What happens if you forget to execute git add before committing?
+
+The unstaged changes will not be included in the commit.
+
+42. Can we commit without a commit message?
+
+A commit can be created using other Git options, but descriptive commit messages are recommended.
+
+43. What happens if you execute git pull without fetching manually?
+
+Git automatically performs the fetch operation followed by integration.
+
+44. Is GitHub necessary to use Git?
+
+No. Git can work entirely on a local computer without GitHub.
+
+45. What is the difference between master and main?
+
+Both are commonly used default branch names. They serve the same purpose; the name depends on repository configuration.
+
+46. Can we push a branch directly to GitHub?
+
+Yes. We can use git push origin branch-name.
+
+47. What is the .git folder?
+
+It is a hidden directory that stores Git repository information, configuration and version history.
+
+48. What is the purpose of git clone?
+
+It creates a local copy of an existing remote repository, including its version history.
+
+49. What is the difference between git clone and git init?
+
+git init creates a new empty Git repository, whereas git clone copies an existing repository.
+
+50. What is the final result of this experiment?
+
+We successfully created a local Git repository, connected it to GitHub, performed commits, fetch and pull operations, created a branch, merged changes and pushed them to the remote repository.
+
+Experiment 2: Spring Boot Application Using Maven
+SOURCE: Spring Boot with Maven lab document 
+E-Note_62665_Content_Document_20260924110524210AM (1).docx
+
+Spring Boot: JPA & DI – albertprofe wiki
+A. Basic viva questions
+1. What is Spring Boot?
+
+Spring Boot is a Java-based framework used to create standalone, production-ready applications with minimal configuration.
+
+2. Why do we use Spring Boot?
+
+It simplifies Java application development by providing auto-configuration, starter dependencies and embedded servers.
+
+3. What is Spring Framework?
+
+Spring is a Java framework used to develop enterprise applications by providing features such as dependency injection and application management.
+
+4. What is Maven?
+
+Maven is a build automation and project management tool used mainly for Java projects.
+
+5. Why do we use Maven?
+
+To manage dependencies.
+
+To compile Java code.
+
+To run tests.
+
+To package applications.
+
+To manage the build lifecycle.
+
+6. What is the difference between Spring and Spring Boot?
+
+Spring is the main application framework, whereas Spring Boot simplifies Spring application development through auto-configuration and starter dependencies.
+
+7. What is a dependency?
+
+A dependency is an external library or component required by an application to perform certain operations.
+
+8. What is pom.xml?
+
+POM stands for Project Object Model. It is an XML file used by Maven to define project information, dependencies, plugins and build configuration.
+
+9. What is an archetype in Maven?
+
+An archetype is a project template used to generate a basic project structure.
+
+10. What is the purpose of maven-archetype-quickstart?
+
+It generates a basic Maven Java project structure containing source and test directories.
+
+B. Project structure questions
+11. What is the purpose of the src folder?
+
+It contains the source code and test code of the project.
+
+12. What is src/main/java?
+
+It contains the main Java application source code.
+
+13. What is src/test/java?
+
+It contains test source code used to test the application.
+
+14. What is App.java?
+
+It is the default Java application file generated by the Maven quickstart archetype.
+
+15. What is AppTest.java?
+
+It is the default test class generated by the Maven archetype.
+
+16. What is groupId?
+
+It identifies the group or organization associated with a Maven project.
+
+17. What is artifactId?
+
+It identifies the project or artifact name.
+
+18. What is the purpose of the version tag in pom.xml?
+
+It specifies the version of the project.
+
+19. What is packaging in Maven?
+
+It specifies the format in which the application is packaged, such as JAR or WAR.
+
+20. What is a JAR file?
+
+JAR stands for Java Archive. It is a package that contains compiled Java classes and related resources.
+
+C. Spring Boot annotations and code
+21. What is an annotation in Java?
+
+An annotation provides metadata about a class, method or other program element.
+
+22. What is @SpringBootApplication?
+
+It is the main Spring Boot annotation that combines configuration, component scanning and auto-configuration.
+
+23. What is auto-configuration?
+
+It automatically configures the application based on the dependencies and settings available in the project.
+
+24. What is component scanning?
+
+It allows Spring to automatically detect and register components such as controllers and services.
+
+25. What is SpringApplication.run()?
+
+It starts the Spring Boot application and initializes the Spring application context.
+
+26. What is a REST API?
+
+A REST API is an interface that allows applications to communicate over HTTP using resource-based endpoints.
+
+27. What is a REST controller?
+
+A REST controller handles HTTP requests and returns data directly as responses.
+
+28. What is @RestController?
+
+It identifies a class as a REST controller, where method return values are written directly to the HTTP response body.
+
+29. What is @GetMapping?
+
+It maps HTTP GET requests to a particular method.
+
+30. What is an endpoint?
+
+An endpoint is a specific URL through which an application can access a particular service or resource.
+
+31. What is the endpoint used in this experiment?
+
+/hello
+
+32. What is the output of the endpoint?
+
+Hello World!
+
+33. What is the purpose of the hello() method?
+
+It handles GET requests to /hello and returns the string "Hello World!".
+
+34. What is HTTP?
+
+HTTP stands for Hypertext Transfer Protocol. It is used for communication between clients and servers.
+
+35. What is the difference between GET and POST?
+
+GET retrieves information from a server.
+
+POST sends data to a server, commonly to create or process a resource.
+
+D. Maven commands and execution
+36. What does mvn clean install do?
+
+It cleans the previous build output, compiles the application, runs tests, packages it and installs the generated artifact into the local Maven repository.
+
+37. What does mvn clean do?
+
+It removes previously generated build files, usually from the target directory.
+
+38. What does mvn install do?
+
+It builds and installs the project artifact into the local Maven repository.
+
+39. What is the purpose of mvn spring-boot:run?
+
+It starts the Spring Boot application using the Spring Boot Maven plugin.
+
+40. What is an embedded Tomcat server?
+
+It is a web server included within the application, allowing the Spring Boot application to run without manually installing an external Tomcat server.
+
+41. What is the default port used in this experiment?
+
+8080.
+
+42. What does localhost mean?
+
+It refers to the local computer on which the application is running.
+
+43. How do you verify whether the application is running successfully?
+
+By opening http://localhost:8080/hello in a web browser and checking whether it displays "Hello World!".
+
+44. What does BUILD SUCCESS mean?
+
+It indicates that Maven completed the build process successfully.
+
+45. What happens if port 8080 is already occupied?
+
+The application may fail to start because another process is using the port.
+
+E. Tricky questions
+46. Do we need Java to run a Spring Boot application?
+
+Yes. Java is required to compile and run the application.
+
+47. Do we need Maven installed separately?
+
+A Maven installation is needed if using the mvn command directly, unless the project uses a Maven Wrapper.
+
+48. What is the difference between JDK and JRE?
+
+JDK is the Java Development Kit, which includes development tools and a runtime. JRE provides the environment required to run Java applications.
+
+49. What is the purpose of the Spring Boot Starter Web dependency?
+
+It provides the libraries required for developing web applications and REST APIs, including Spring MVC and an embedded Tomcat server by default.
+
+50. What is the purpose of spring-boot-maven-plugin?
+
+It provides Maven integration for Spring Boot applications, including the ability to run and package executable applications.
+
+51. What happens if we remove @RestController?
+
+The class will no longer be recognized as a REST controller, so the endpoint will not be registered as intended.
+
+52. What happens if we change @GetMapping("/hello") to @GetMapping("/welcome")?
+
+The endpoint changes to /welcome, and the old /hello endpoint will no longer be mapped by that method.
+
+53. Can Spring Boot applications be used for backend development?
+
+Yes. They are widely used to develop backend services, REST APIs and web applications.
+
+54. What is the application context?
+
+It is the Spring container that manages application components and their dependencies.
+
+55. What is the final result of this experiment?
+
+We successfully created a Spring Boot application using Maven, built it, executed it locally and verified the /hello REST endpoint.
+
+Experiment 3: Continuous Integration and Deployment Using GitHub Actions
+SOURCE: GitHub Actions and GitHub Pages lab document 
+E-Note_64226_Content_Document_20261022091314807AM (1) (1).docx
+
+I posted this DevOps Project almost 2 years ago and it hit close to half a million views on YouTube.
+
+𝗡𝗼, 𝘁𝗵𝗶𝘀 𝗶𝘀 𝗻𝗼𝘁 𝗮 𝗰𝗲𝗹𝗲𝗯𝗿𝗮𝘁𝗶𝗼𝗻 𝗽𝗼𝘀𝘁. 
+
+After almost 2 years, this… | Abhishek Veeramalla | 51 comments
+A. Basic viva questions
+1. What is Continuous Integration (CI)?
+
+CI is a software development practice in which developers frequently integrate their code changes into a shared repository, allowing automated building and testing.
+
+2. What is Continuous Deployment (CD)?
+
+Continuous Deployment is the process of automatically deploying successfully validated code changes to a production environment.
+
+3. What is CI/CD?
+
+CI/CD stands for Continuous Integration and Continuous Delivery/Deployment. It automates software building, testing and deployment.
+
+4. What is GitHub Actions?
+
+GitHub Actions is a CI/CD platform provided by GitHub that automates software development workflows.
+
+5. Why do we use GitHub Actions?
+
+To automate testing.
+
+To automate building.
+
+To automate deployment.
+
+To reduce manual work.
+
+To improve development efficiency.
+
+6. What is GitHub Pages?
+
+GitHub Pages is a hosting service that allows us to publish static websites directly from a GitHub repository.
+
+7. What is a static website?
+
+A static website consists of files such as HTML, CSS and JavaScript that are served to users without requiring server-side processing to generate each page.
+
+8. What is the difference between GitHub and GitHub Actions?
+
+GitHub hosts repositories, whereas GitHub Actions automates workflows associated with those repositories.
+
+9. What is a workflow?
+
+A workflow is an automated process defined in a YAML file that contains jobs and steps.
+
+10. What is YAML?
+
+YAML stands for YAML Ain't Markup Language. It is a human-readable data serialization language used for configuration files.
+
+B. GitHub Actions components
+11. What are the main components of GitHub Actions?
+
+Workflow
+
+Event
+
+Job
+
+Runner
+
+Step
+
+Action
+
+12. What is an event?
+
+An event is an activity that triggers a workflow, such as pushing code to a repository.
+
+13. What is a job?
+
+A job is a group of steps that execute on a runner.
+
+14. What is a runner?
+
+A runner is a server or virtual machine that executes the jobs in a GitHub Actions workflow.
+
+15. What is a step?
+
+A step is an individual task within a job.
+
+16. What is an action?
+
+An action is a reusable unit of code that performs a particular task in a workflow.
+
+17. What is the purpose of runs-on: ubuntu-latest?
+
+It specifies that the workflow job should execute on a GitHub-hosted Ubuntu environment.
+
+18. What is workflow_dispatch?
+
+It allows a workflow to be triggered manually from GitHub.
+
+19. What is the purpose of push?
+
+It triggers the workflow when code is pushed to the specified branch.
+
+20. What is the purpose of specifying branches: ["main"]?
+
+It ensures that the workflow is triggered by push events targeting the main branch.
+
+C. YAML configuration questions
+21. What is the purpose of the name field?
+
+It specifies the name of the workflow.
+
+22. What is the purpose of on in YAML?
+
+It specifies the events that trigger the workflow.
+
+23. What is the purpose of permissions?
+
+It defines the permissions granted to the workflow's automatically provided token.
+
+24. What does contents: read mean?
+
+It allows the workflow to read repository contents.
+
+25. What does pages: write mean?
+
+It grants permission to publish content to GitHub Pages.
+
+26. What does id-token: write mean?
+
+It allows the workflow to request an OIDC identity token, used in supported authentication workflows.
+
+27. What is the purpose of concurrency?
+
+It controls concurrent workflow executions belonging to the same concurrency group.
+
+28. What does cancel-in-progress: false mean?
+
+It specifies that an already running workflow in the same concurrency group should not be cancelled just because another run starts.
+
+29. What is the purpose of environment?
+
+It specifies the deployment environment associated with a job.
+
+30. What is github-pages?
+
+It is the deployment environment name used in the experiment for GitHub Pages.
+
+D. Workflow actions
+31. What is actions/checkout@v4?
+
+It checks out the repository so that the workflow can access its files.
+
+32. What is actions/configure-pages@v5?
+
+It prepares the GitHub Pages deployment environment.
+
+33. What is actions/upload-pages-artifact@v3?
+
+It packages and uploads the static website files as an artifact for deployment.
+
+34. What is actions/deploy-pages@v4?
+
+It deploys the uploaded website artifact to GitHub Pages.
+
+35. What is an artifact?
+
+An artifact is a collection of files produced or packaged during a workflow run that can be used by later workflow steps or jobs.
+
+36. What is the purpose of path: '.'?
+
+It specifies the current directory as the location containing the website files to upload.
+
+37. What is the purpose of index.html?
+
+It is the default entry page of the website, which browsers and web servers commonly look for when opening a website.
+
+38. What is the purpose of HTML?
+
+HTML stands for HyperText Markup Language. It defines the structure and content of a webpage.
+
+39. What is CSS?
+
+CSS stands for Cascading Style Sheets. It controls the appearance and layout of webpages.
+
+40. What is JavaScript?
+
+JavaScript is a programming language used to add interactivity and dynamic functionality to webpages.
+
+E. Deployment and practical questions
+41. What is deployment?
+
+Deployment is the process of making an application or website available to users.
+
+42. What is the difference between CI and CD?
+
+CI focuses on integrating and validating code changes, whereas CD focuses on making validated changes ready for or automatically available in the deployment environment.
+
+43. What happens when we push code to the main branch?
+
+The push event triggers the GitHub Actions workflow, which checks out the repository, prepares Pages, uploads the website artifact and deploys it.
+
+44. Where can we monitor the workflow execution?
+
+In the Actions tab of the GitHub repository.
+
+45. How do we know whether deployment was successful?
+
+The workflow run should complete successfully, and the deployed website should be accessible through its published URL.
+
+46. What is the website URL used in this experiment?
+
+https://aniluvce.github.io/project/
+
+47. What happens when we modify index.html and push the changes?
+
+A new workflow run is triggered, and the updated website is deployed automatically.
+
+48. Why do we use GitHub Pages instead of running the website locally?
+
+GitHub Pages hosts the website online, allowing other users to access it through a public URL.
+
+49. Can GitHub Pages host dynamic backend applications directly?
+
+No. GitHub Pages is intended for static website hosting and does not directly execute backend server-side code.
+
+50. What is the difference between manual and automatic deployment?
+
+Manual deployment requires a person to initiate the deployment process, whereas automatic deployment is triggered by predefined events such as pushing code.
+
+51. What happens if the workflow fails?
+
+The workflow run is marked as failed, and we can inspect its logs in the Actions tab to identify the error.
+
+52. What is a deployment URL?
+
+It is the web address through which users can access the deployed application.
+
+53. What is the purpose of the Settings → Pages section?
+
+It allows us to configure GitHub Pages and view the published website URL.
+
+54. What is the difference between a repository and a deployed website?
+
+A repository stores the website's source files and version history, whereas the deployed website is the published version accessible through a browser.
+
+55. What is the final result of this experiment?
+
+We successfully configured GitHub Actions to automatically deploy a static website to GitHub Pages whenever changes were pushed to the main branch.
+
+Last-minute revision sheet
+These are the things I'd prioritise if your examiner has limited time.
+
+Experiment 1 – Git
+Question
+
+Answer to remember
+
+Git
+
+Distributed version control system
+
+GitHub
+
+Online repository hosting platform
+
+git init
+
+Initializes repository
+
+git add
+
+Stages changes
+
+git commit
+
+Saves changes
+
+git push
+
+Uploads changes
+
+git fetch
+
+Downloads remote changes
+
+git pull
+
+Fetches and integrates changes
+
+git merge
+
+Combines branches
+
+origin
+
+Remote repository name
+
+Branch
+
+Independent line of development
+
+Experiment 2 – Spring Boot and Maven
+Question
+
+Answer to remember
+
+Spring Boot
+
+Java application framework
+
+Maven
+
+Build automation tool
+
+pom.xml
+
+Maven configuration file
+
+JAR
+
+Java Archive
+
+@SpringBootApplication
+
+Main Spring Boot annotation
+
+@RestController
+
+Defines REST controller
+
+@GetMapping
+
+Maps GET requests
+
+SpringApplication.run()
+
+Starts application
+
+mvn clean install
+
+Cleans, builds, tests and installs
+
+mvn spring-boot:run
+
+Runs application
+
+Port
+
+8080
+
+Endpoint
+
+/hello
+
+Output
+
+Hello World!
+
+Experiment 3 – GitHub Actions
+Question
+
+Answer to remember
+
+CI
+
+Continuous Integration
+
+CD
+
+Continuous Delivery/Deployment
+
+GitHub Actions
+
+Workflow automation
+
+GitHub Pages
+
+Static website hosting
+
+YAML
+
+Configuration language
+
+Workflow
+
+Automated process
+
+Event
+
+Triggers workflow
+
+Job
+
+Group of steps
+
+Runner
+
+Executes jobs
+
+Step
+
+Individual task
+
+Artifact
+
+Packaged files
+
+workflow_dispatch
+
+Manual trigger
+
+push
+
+Push event trigger
+
+index.html
+
+Default webpage
+
+10 questions that could catch you off guard
+These are particularly worth knowing because they test whether you understand what you performed rather than simply memorising commands.
+
+Can Git work without GitHub? Yes, Git works locally.
+
+Can we use GitHub without Git? Yes, files can be managed directly through GitHub's website.
+
+Does fetch merge changes? No.
+
+Does pull perform fetch? Yes, followed by integration.
+
+What happens if you forget to stage a file? Its changes won't be included in the commit.
+
+Why do we use Maven instead of downloading every Java library manually? Maven manages dependencies automatically.
+
+Why is Spring Boot called a standalone application framework? It can run with an embedded server.
+
+Can we access localhost from another person's computer? Not normally using their own localhost; localhost refers to their own machine.
+
+Does GitHub Pages support backend execution? No, it hosts static websites.
+
+What happens if we push changes to a different branch? The workflow configured only for pushes to main will not be triggered by that push.
+
+My recommended viva preparation order
+Highest priority
+Memorise all the commands in Experiment 1 and their differences.
+
+Learn the Spring Boot annotations and Maven commands in Experiment 2.
+
+Understand the GitHub Actions YAML components and deployment sequence in Experiment 3.
+
+Practise explaining the aim, procedure and result of each experiment in your own words.
+
+One important thing: Your second document has a small inconsistency: the generated Maven project uses com.example as its package, while the application code declares com.example.helloworld. If asked about this, explain that the package declaration and directory structure should match for the project to compile correctly.
+
+You now have 165 viva questions with answers across all three experiments. I'd focus on the definitions, command differences, annotations and practical execution questions first. 💗
+
+
+
+
+
