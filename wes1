@@ -1,0 +1,239 @@
+I've typed all three pages below, keeping the original order, commands, explanations and headings. I've also formatted the commands properly so they're easier to copy and study.
+
+### LAB 1 – Git Commands
+
+### 1\. Creating a folder and repository
+
+```bash
+mkdir folder_name
+cd foldername
+ls
+```
+
+* `mkdir folder_name` – Creates a new folder.
+
+* `cd foldername` – Changes the current directory to the specified folder.
+
+* `ls` – Lists the files and folders in the current directory.
+
+### 2\. Initialising Git
+
+```bash
+git init
+```
+
+\- To create an empty Git repository.
+
+### 3\. Creating a file
+
+```bash
+gedit filename.exe
+```
+
+\- To create/open the required file.
+
+### 4\. Checking Git status
+
+```bash
+git status
+```
+
+\- To check the status of the Git repository.
+
+### 5\. Adding a particular file
+
+```bash
+git add filename.exe
+```
+
+\- To add a particular file.
+
+### 6\. Checking status again
+
+```bash
+git status
+```
+
+### 7\. Committing changes
+
+```bash
+git commit -m "msg"
+```
+
+\- To pass/record changes to the repository.
+
+### 8\. Adding all files
+
+```bash
+git add .
+```
+
+\- To add all files.
+
+### 9\. Connecting the remote repository
+
+```bash
+git remote add origin https://github.com/username/repository_name.git
+```
+
+* To add all files to the repository.
+
+* Manually link the repository.
+
+### 10\. Checking the branch
+
+```bash
+git branch
+```
+
+\- To see the repository branch in which we are working.
+
+### 11\. Pushing to GitHub
+
+```bash
+git push -u origin master
+```
+
+\- To push the files to the remote repository.
+
+### Username and Password
+
+* The file will be pushed to the repository.
+
+* Username: Figure out?
+
+* Personal Access Token: Developer settings → Personal access tokens → Tokens (classic).
+
+* Generate token (create the old one) → Give name → New repo should be checked.
+
+* Save the token.
+
+* Copy and paste it for the password.
+
+### Git Branch Commands
+
+### 1\. Creating a new branch
+
+```bash
+git branch branch_name
+```
+
+\- To create a new branch.
+
+### 2\. Switching branches
+
+```bash
+git checkout branch_name
+```
+
+\- To switch/use the specified branch.
+
+### 3\. Creating and switching to a branch
+
+```bash
+git checkout -b branchname
+```
+
+\- To create and switch to a branch.
+
+### 4\. Deleting a branch
+
+```bash
+git branch -d branch
+```
+
+* To delete a branch.
+
+* It should not be the branch you are currently on.
+
+* You should be in the `master` branch or any other branch.
+
+### 5\. Pushing a branch
+
+```bash
+git push -u origin branch
+```
+
+\- The branch created in the terminal will be loaded in GitHub after this command.
+
+### NEXT LAB – Git Pull, Fetch and Merge
+
+* Go to the directory (in the folder).
+
+* Click on Open in Terminal (by right-clicking on an empty space).
+
+### 1\. Git Pull
+
+```bash
+git pull
+```
+
+* This fetches and updates code from GitHub to the local repository from the main repository.
+
+* You will get the files you uploaded in Git.
+
+### 2\. Git Fetch
+
+```bash
+git fetch
+```
+
+\- Fetches code but doesn't update it to local.
+
+### 3\. Git Merge
+
+```bash
+git merge
+```
+
+\- Updates the local repository.
+
+### Commands (Right-side Page)
+
+### 1\. Git Init
+
+```bash
+git init
+```
+
+\- Creates an empty Git repository.
+
+### 2\. Git Status
+
+```bash
+git status
+```
+
+\- Shows the status of the working directory and repository.
+
+### 3\. Git on Branch Master
+
+```bash
+git branch
+```
+
+\- Shows the current branch.
+
+### 4\. Git Add
+
+```bash
+git add filename
+```
+
+\- Adds the specified file to the staging area.
+
+```bash
+git add .
+```
+
+\- To add all files.
+
+### 5\. Git Commit
+
+```bash
+git commit -m "msg"
+```
+
+\- To commit changes to the repository.
+
+Small note: I have preserved the commands from your notebook. A few handwritten explanations were faint, so I've made those readable without changing the intended meaning. Also, `git pull` and `git fetch` have slightly different behaviours: `git pull` fetches and integrates changes, whereas `git fetch` only downloads the remote updates.
