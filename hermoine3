@@ -137,3 +137,9 @@ Step 9: Test Automatic Deployment
 This demonstrates continuous deployment using GitHub Actions and GitHub Pages.
 Result
 Successfully studied and implemented automated deployment of a static website using GitHub Actions and GitHub Pages. The workflow was configured to trigger on pushes to the main branch, upload the website files, and deploy them automatically. The deployed website was accessed and verified using its GitHub Pages URL.
+
+
+so first u do the commands here for helloworldapplication and pom.xml then go to settings and pages then enable github actions 
+then actions there u go for Find Deploy static content to Pages
+
+then u go back to changes and ull find ur website where you will find the op 
