@@ -1,0 +1,96 @@
+Of course! Here's the typed version of both pages, keeping the original order, commands and explanations. I've marked a couple of unclear handwritten portions.
+
+### Program 2: Maven
+
+Date: 24/9/26
+
+To implement code, build, test, configure and monitor the software application with DevOps.
+
+Steps:
+
+* To use this, make sure `pom.xml` is present.
+
+* Check if Java and Maven are present first.
+
+```bash
+java --version
+mvn --version
+```
+
+3\. Generate a Maven project:
+
+```bash
+mvn archetype:generate -DgroupId=com.example -DartifactId=HelloMaven -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
+```
+
+4\. Then use the command:
+
+```bash
+cd hellomaven
+```
+
+* Now, let's check HelloWorld (in our case, HelloMaven) is visible when you type this.
+
+* Later, use the command below to open the file:
+
+```bash
+gedit pom.xml
+```
+
+You will find the `pom.xml` file. Here, you need to edit based on what is there and what is not (as per the manual).
+
+* Then save.
+
+* Go to:
+
+```bash
+cd src/main/java/com/example
+```
+
+* Again, now you'll get `HelloWorldApplication.java`.
+
+* Then:
+
+```bash
+gedit HelloWorldApplication.java
+```
+
+11\. Then save the same thing as `pom.xml`.
+
+### Continuation
+
+So there has to be only one App. Java / HelloWorld Application.
+
+Change directory:
+
+```bash
+cd ../../../../
+```
+
+So you will get `~/helloworld/src` and then use:
+
+```bash
+cd ..
+```
+
+When you get this, execute:
+
+```bash
+mvn clean install
+```
+
+Then:
+
+```bash
+mvn spring-boot:run
+```
+
+Then go to localhost and type `hello` in Chrome.
+
+It should look like:
+
+```text
+localhost:8080/hello
+```
+
+Small note: I've retained the commands as written in your notebook rather than silently changing them. Some handwritten parts, especially the explanation around editing `pom.xml`, are slightly unclear.
